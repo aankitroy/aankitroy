@@ -15,10 +15,11 @@ Tech entrepreneur backed by Y Combinator, with over a decade of engineering lead
 - Help businesses navigate and leverage the AI landscape for measurable results.
 
 📌 **Featured Projects:**
-- [Trogen Backend](https://github.com/aankitroy/trogen-backend) & [Frontend](https://github.com/aankitroy/trogen-frontend)
-- [Symantic Layer](https://github.com/aankitroy/symantic-layer)
-- [Full-Stack AI Agent Mastery](https://github.com/aankitroy/full-stack-ai-agent-mastery)
-- [Analytics Platform](https://github.com/aankitroy/analytics-platform)
+- **Zerolag** _(private)_: describe an AI agent in plain English, and Zerolag plans it with you, builds and tests it, then deploys it as an API. Every model and tool call runs through a metered gateway.
+- **[Humanizer](https://github.com/aankitroy/humanizer)**: a local web app that rewrites AI-written drafts into natural prose, using an open-source 12B humanizer model plus rule-based voice and style layers. Nothing leaves your machine.
+- **[Full-Stack AI Agent Mastery](https://github.com/aankitroy/full-stack-ai-agent-mastery)**: an open, community learning resource on AI agent patterns, multi-agent systems and taking them to production.
+- **Semantic Layer** _(private)_: centralized metrics management on Synmetrix and Cube, with one governed data model across sources, served to any BI tool over SQL.
+- **Analytics Platform** _(private)_: a multi-tenant product analytics pipeline with Kafka ingestion, a ClickHouse database per client, and Airflow orchestration.
 
 Let’s connect, collaborate, and shape the future of AI together!
 
