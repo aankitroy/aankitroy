@@ -18,8 +18,6 @@ Tech entrepreneur backed by Y Combinator, with over a decade of engineering lead
 - **[Zerolag](https://github.com/Sarathi-Inc/zerolag)**: describe an AI agent in plain English, and Zerolag plans it with you, builds and tests it, then deploys it as an API. Every model and tool call runs through a metered gateway.
 - **[Humanizer](https://github.com/aankitroy/humanizer)**: a local web app that rewrites AI-written drafts into natural prose, using an open-source 12B humanizer model plus rule-based voice and style layers. Nothing leaves your machine.
 - **[LLM Fine-Tuning, Step by Step](https://github.com/aankitroy/finetuning-llm)**: a hands-on course for fine-tuning LLMs on a single Apple Silicon Mac, from a training loop written from scratch through LoRA, QLoRA, DPO and GRPO to exporting a GGUF model. A local dashboard tracks your progress.
-- **Semantic Layer** _(private)_: centralized metrics management on Synmetrix and Cube, with one governed data model across sources, served to any BI tool over SQL.
-- **Analytics Platform** _(private)_: a multi-tenant product analytics pipeline with Kafka ingestion, a ClickHouse database per client, and Airflow orchestration.
 
 Let’s connect, collaborate, and shape the future of AI together!
 
